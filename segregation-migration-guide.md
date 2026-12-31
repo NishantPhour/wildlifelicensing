@@ -4,7 +4,7 @@
 
 Dump base tables and data required fo Wildlife Licensing
 ```
-pg_dump -U ledger_user_name -W --exclude-table='django_cron*' -t 'wl_*' -t 'django_*' -t 'auth_group' -t 'auth_group_permissions' -t 'auth_permission' -t 'accounts_*' -t 'address_*' -t 'licence_licence' -t 'licence_licencetype'' ledger_database_name -h ledger_database_host > wl_ledger_tables.sql
+pg_dump -U ledger_user_name -W --exclude-table='django_cron*' -t 'wl_*' -t 'django_*' -t 'auth_group' -t 'auth_group_permissions' -t 'auth_permission' -t 'accounts_*' -t 'address_*' -t 'licence_licence' -t 'licence_licencetype' ledger_database_name -h ledger_database_host > wl_ledger_tables.sql
 ```
 
 Dump only the reversion table schema (will assess this data at a later date)
